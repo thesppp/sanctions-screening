@@ -1,0 +1,20 @@
+# Virtual environment (anyone can rebuild it from requirements.txt)
+.venv/
+
+# EU sanctions list (large file, download it with the download script)
+data/targets.simple.csv
+
+# SQLite database (created when the tool runs)
+*.db
+
+# Python cache files (created automatically when code runs)
+__pycache__/
+*.pyc
+
+# Test cache
+.pytest_cache/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
