@@ -1,0 +1,51 @@
+customer_id,full_name,date_of_birth,country,test_expected,test_note
+C001,Agnė Paulauskaitė,1999-02-28,LT,no match,made up
+C002,Rūta Stankevičienė,1968-11-04,LT,no match,made up
+C003,Ali Mohammadi,1995-06-25,SE,no match,"made up, similar to a listed name"
+C004,Mohammed Safwan Qatan,1971-05-02,SY,match,Mohammad Safwan KATAN (EU-SYR): other spelling
+C005,Herman Kadyrov,1965-10-15,RU,match,"German Rustemovich KADYROV (EU-UKR): G/H transliteration, no middle name"
+C006,Mehmet Yılmaz,1981-01-22,TR,no match,made up
+C007,Darius Žukauskas,1975-10-09,LT,no match,made up
+C008,Maxim Butranets,1978-12-12,BY,match,"Maksim Viktaravich BUTRANETS (EU-BLR): Maxim/Maksim, no middle name"
+C009,Eglė Rimkutė,1986-07-21,LT,no match,made up
+C010,Anna Kozlova,1993-12-01,LT,no match,"made up, similar to a listed name"
+C011,Katarzyna Wiśniewska,1991-09-06,PL,no match,made up
+C012,Ieva Kazlauskaitė,1995-08-23,LT,no match,made up
+C013,Sergey Golovko,1988-02-14,LT,no match,"made up, similar to a listed name"
+C014,Ilia Pavlovich Kozlov,1973-10-17,RU,match,Ilya Pavlovich KOZLOV (EU-HR): other spelling of first name
+C015,Olena Kovalenko,1982-02-25,UA,no match,made up
+C016,Emma Johansson,1990-06-01,SE,no match,made up
+C017,Nesrine Ben Ali,1987-01-16,TN,match,Nesrine Bent Zine El Abidine Ben Haj Hamda BEN ALI (EU-TUN): long name shortened
+C018,Mindaugas Vaitkus,1983-06-17,LT,no match,made up
+C019,Marie Dubois,1977-08-08,FR,no match,made up
+C020,Dmitry Kholin,1977-09-25,RU,match,"Dmitryi Vladimirovich KHOLIN (EU-UKR): other spelling, no middle name"
+C021,Lars Nielsen,1969-09-13,DK,no match,made up
+C022,Viktor Sobolevsky,1961-09-30,PL,no match,"made up, similar to a listed name"
+C023,Anna Müller,1989-01-19,DE,no match,made up
+C024,Jana Nováková,1978-12-24,CZ,no match,made up
+C025,Nino Beridze,1993-07-07,GE,no match,made up
+C026,Paweł Nowak,1980-03-11,PL,no match,made up
+C027,Lukas Butkus,1992-12-03,LT,no match,made up
+C028,Jonas Petraitis,1987-05-12,LT,no match,made up
+C029,Tomas Jankauskas,1979-01-30,LT,no match,made up
+C030,Ani Hakobyan,1997-04-26,AM,no match,made up
+C031,Priya Sharma,1995-10-10,IN,no match,made up
+C032,Giulia Rossi,1996-03-02,IT,no match,made up
+C033,Marek Zieliński,1972-05-27,PL,no match,made up
+C034,Sofia Papadopoulou,1988-05-05,GR,no match,made up
+C035,Alexei Ivanov,1990-07-03,LT,no match,"made up, similar to a listed name"
+C036,Andris Bērziņš,1990-08-16,LV,no match,made up
+C037,Liam O'Connor,1986-03-29,IE,no match,made up
+C038,Aleksandr Vasilyev,1975-03-24,BY,match,"Alexandr Pavlovich VASILIEV (EU-BLR): transliteration, no middle name"
+C039,Greta Navickaitė,2001-04-15,LT,no match,made up
+C040,Carlos García López,1984-12-14,ES,no match,made up
+C041,Gholamali Mohamadi,1963-06-22,IR,match,"Gholam Ali MOHAMMADI (EU-IRN): first name joined, one m missing"
+C042,Felix Schmidt,1994-10-31,DE,no match,made up
+C043,Petr Vakulenko,1984-12-29,RU,match,"Pyotr Vladimirovich VAKULENKO (EU-UKR): Pyotr/Petr, no middle name"
+C044,Luis Perez Olivas,1956-01-08,NI,match,Luís PÉREZ OLIVAS (EU-NIC): accents missing
+C045,Dmitry Trofimenko,1985-11-21,UA,no match,"made up, similar to a listed name"
+C046,Irina Petrova,1979-04-09,LV,no match,"made up, similar to a listed name"
+C047,Mohammad Rahimi,1982-03-17,DE,no match,"made up, similar to a listed name"
+C048,Petina Irina,1972-08-31,RU,match,"Irina Alexandrovna PETINA (EU-UKR): surname first, no middle name"
+C049,SOBOLEV Viktor Ivanovich,1950-02-23,RU,match,Viktor Ivanovich SOBOLEV (EU-UKR): surname first
+C050,Oksana Bondarenko,1974-11-18,UA,no match,made up
